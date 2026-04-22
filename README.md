@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Title: D-Link DCS-935L HNAP Service `SetDeviceSettings` Stack Buffer Overflow Vulnerability (RCE)
 
 **BUG\_Author:** \[Your Username]
@@ -145,3 +146,7 @@ Triggering this vulnerability requires prior login to obtain Web administrator p
 
 3. **Exploitation Result**
    The program triggers a stack overflow when parsing and processing `AdminPassword`. Since `$ra` is overwritten, the program flow will jump to our machine code pre-arranged at `0x2B28AC80`. At this point, the device is successfully compromised, returning a high-privilege interactive Shell.
+=======
+# DCS-935L-HNAP-Service-CVE
+This vulnerability exists in the HNAP service handler of the D-Link DCS-935L firmware. An attacker can exploit a flaw in `AESDecrypt` and its underlying decoding function by sending a specially crafted malicious XML request, triggering a stack-based buffer overflow and subsequently achieving Remote Code Execution (RCE).
+>>>>>>> 58e7f0f03e32b1d29dc6fc5645a502ec347899d4
